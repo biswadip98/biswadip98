@@ -82,6 +82,23 @@ delivery pipelines and scalable software solutions.
 
 </div>
 
+
+## 🐍 My Contribution Journey
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/biswadip98/biswadip98/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/biswadip98/biswadip98/output/snake.svg"/>
+  <img alt="Contribution snake animation"
+    src="https://raw.githubusercontent.com/biswadip98/biswadip98/output/snake-dark.svg"/>
+</picture>
+
+</div>
+
+
 ## 💡 Engineering Philosophy
 
 > Automate what is repetitive.
