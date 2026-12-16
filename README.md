@@ -1,136 +1,108 @@
 <div align="center">
 
-<img src="./ai-devops-banner.gif" alt="Biswadip Bhattacharjee — AI DevOps Engineer and Agentic DevOps Engineer" width="100%" />
+<img src="./ai-devops-neon-banner.gif" width="100%" alt="Biswadip Bhattacharjee — AI DevOps Engineer and Agentic DevOps Engineer. AI agents, MCP, RAG, Kubernetes and AWS."/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-biswadip.online-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.biswadip.online/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswadipbhattacharjee/)
-[![Pipeline Medic](https://img.shields.io/badge/Featured_Project-Pipeline_Medic-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biswadip98/pipeline-medic)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-biswadip.online-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.biswadip.online/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswadipbhattacharjee/)
+[![Pipeline Medic](https://img.shields.io/badge/FLAGSHIP-Pipeline_Medic-9333EA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biswadip98/pipeline-medic)
 
-**AI agents for software delivery, production reliability and secure cloud operations.**
+**Building AI agents for secure software delivery, cloud operations and infrastructure reliability.**
 
-**Open to AI DevOps Engineer and Agentic DevOps Engineer opportunities**
+![Open to opportunities](https://img.shields.io/badge/OPEN_TO-AI_DevOps_%26_Agentic_DevOps_Roles-059669?style=flat-square)
 
 </div>
 
-## About me
+## 👨‍💻 About me
 
-I'm **Biswadip Bhattacharjee**, an AI DevOps Engineer with a foundation in production DevOps and cloud infrastructure. I have 2.5+ years of DevOps experience, working with AWS, Kubernetes, CI/CD, GitOps, DevSecOps and observability.
+I'm **Biswadip Bhattacharjee**, an AI DevOps and Agentic DevOps Engineer with **2.5+ years of DevOps experience** across AWS, Kubernetes, CI/CD, GitOps, DevSecOps and observability.
 
-I'm extending that experience into **agentic DevOps**: AI agents that inspect operational evidence, retrieve relevant knowledge, propose remediation and act only within explicit security and approval boundaries.
+I build AI-assisted engineering workflows that turn operational evidence into actionable, reviewable remediation — with explicit permissions, security controls and human approval.
 
-- Building AI-assisted CI/CD failure diagnosis and runbook retrieval.
-- Connecting AI agents to operational tooling using MCP and controlled tool calling.
-- Exploring production-oriented agent deployment, memory, evaluation and observability with Amazon Bedrock AgentCore.
-- Designing secure, reviewable remediation workflows with a human in control.
+## 🚀 Flagship project — Pipeline Medic
 
-## Featured project — Pipeline Medic
+[![Explore Pipeline Medic](https://img.shields.io/badge/Pipeline_Medic-Agentic_DevOps-9333EA?style=for-the-badge&logo=github)](https://github.com/biswadip98/pipeline-medic)
+[![Last commit](https://img.shields.io/github/last-commit/biswadip98/pipeline-medic?style=flat-square&color=0D9488)](https://github.com/biswadip98/pipeline-medic/commits/main/)
+[![Open PRs](https://img.shields.io/github/issues-pr/biswadip98/pipeline-medic?style=flat-square&color=7C3AED)](https://github.com/biswadip98/pipeline-medic/pulls)
 
-[**Pipeline Medic → Explore the repository**](https://github.com/biswadip98/pipeline-medic)
+**An agentic CI/CD failure analysis and controlled remediation project.** AI proposes a fix based on evidence, explicit human approval authorizes the change, and the application executes within policy boundaries.
 
-**An agentic DevOps project focused on controlled CI/CD failure analysis and remediation.**
+<img src="./agentic-remediation-flow.gif" alt="Conceptual flow: detect CI failure, diagnose using AI and read-only tools, validate a proposed fix, obtain authorized human approval, execute and verify with CI." width="100%"/>
 
-| Capability | Engineering approach |
-| :--- | :--- |
-| Failure analysis | Analyze failed pipeline evidence and identify probable causes |
-| Controlled tool access | Read-only model tools; separate application execution layer |
-| Fix proposals | Generate a proposed change for review rather than blindly modifying code |
-| Approval gates | Bind approval to an authorized role, proposal and expiry |
-| Secure execution | Scoped Git operations, restricted paths and proposal integrity checks |
-| Verification | Review changes and validate through CI and security tests |
-
-### Conceptual agentic remediation flow
-
-```mermaid
-flowchart TD
-    A["Failed CI/CD workflow"] --> B["Collect operational evidence"]
-    B --> C["AI agent: diagnose and propose"]
-    K["Read-only tools and runbook context"] --> C
-    C --> D["Validate proposed remediation"]
-    D --> E{"Authorized human approval?"}
-    E -->|No| F["Stop / revise proposal"]
-    E -->|Yes| G["Controlled execution"]
-    G --> H["Pull request and CI verification"]
-    H --> I["Audit trail and feedback"]
-```
+| 🧠 Intelligence | 🔐 Security | ⚙️ Execution |
+| :--- | :--- | :--- |
+| Failure diagnosis and fix proposals | Read-only tools, scoped access and role-based approval | Restricted paths, integrity checks and CI verification |
 
 [Source code](https://github.com/biswadip98/pipeline-medic) · [CI workflows](https://github.com/biswadip98/pipeline-medic/actions) · [Security model](https://github.com/biswadip98/pipeline-medic/security)
 
-## Production engineering impact
+## 📊 Production engineering impact
 
-Selected professional experience outcomes reported in my resume. These are not benchmarks for Pipeline Medic.
+<img src="./engineering-impact.png" width="100%" alt="Selected professional experience outcomes: approximately 45% faster builds; approximately 5-minute rollback time; 99.9% production uptime; approximately 30% fewer identified vulnerabilities; approximately 35% less troubleshooting effort; approximately 15% lower AWS cost."/>
 
-| **~45%** faster builds | **~5 min** rollback time | **99.9%** uptime |
-| :---: | :---: | :---: |
-| GitHub Actions + Docker | Argo CD + Helm | Production microservices |
-| **~30%** fewer identified vulnerabilities | **~35%** less troubleshooting effort | **~15%** lower AWS cost |
-| CI/CD security scanning | Prometheus, Grafana, Loki | Autoscaling and traffic routing |
+*Selected professional experience metrics reported in my resume — not Pipeline Medic benchmarks.*
 
-## AI DevOps engineering stack
+## 🧩 AI DevOps engineering stack
 
 **Agentic AI & intelligent automation**
 
-![Amazon Bedrock AgentCore](https://img.shields.io/badge/Amazon_Bedrock-AgentCore-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Tool_Integration-6D28D9?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-Runbook_Retrieval-0D9488?style=flat-square)
-![LLM](https://img.shields.io/badge/LLM_APIs-Tool_Calling-2563EB?style=flat-square)
-![Agent Memory](https://img.shields.io/badge/Agent-Memory-475569?style=flat-square)
-![Claude Code](https://img.shields.io/badge/Claude_Code-Coding_Assistance-B45309?style=flat-square)
-![Guardrails](https://img.shields.io/badge/Guardrails-Human_Approval-15803D?style=flat-square)
-![RBAC](https://img.shields.io/badge/RBAC%20%2F%20OAuth-Scoped_Access-334155?style=flat-square)
+![Amazon Bedrock AgentCore](https://img.shields.io/badge/Bedrock-AgentCore-F97316?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Tool_Integration-7C3AED?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-Retrieval-0891B2?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-Tool_Calling-2563EB?style=for-the-badge)
+![Agent Memory](https://img.shields.io/badge/Agent-Memory-DB2777?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-AI_Engineering-D97706?style=for-the-badge)
+![Guardrails](https://img.shields.io/badge/Guardrails-Human_Approval-059669?style=for-the-badge)
+![RBAC](https://img.shields.io/badge/RBAC%20%2F%20OAuth-Scoped_Access-475569?style=for-the-badge)
 
-**Cloud and infrastructure as code**
+**☁️ Cloud & infrastructure as code**
 
 ![Cloud and IaC](https://skillicons.dev/icons?i=aws,terraform,ansible,linux&theme=dark)
 
-AWS EC2 · EKS · VPC · IAM · S3 · ALB · Secrets Manager · CloudWatch
+EC2 · EKS · VPC · IAM · S3 · ALB · Secrets Manager · CloudWatch
 
-**Containers, GitOps and software delivery**
+**🚀 Containers, CI/CD & GitOps**
 
 ![Delivery and GitOps](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git&theme=dark)
 
-Argo CD · Helm · HPA · Envoy Gateway · Kubernetes Gateway API · ChatOps
+Argo CD · Helm · HPA · Envoy Gateway · Gateway API · ChatOps
 
-**Observability, security and automation**
+**🛡️ Observability, DevSecOps & automation**
 
 ![Observability and automation](https://skillicons.dev/icons?i=prometheus,grafana,python,bash&theme=dark)
 
 Loki · Promtail · DORA metrics · SonarQube · OWASP ZAP · Trivy · RCA
 
-## AI DevOps in practice
+## 🛠️ More engineering projects
 
-| Engineering project | What it demonstrates |
+| Project | Engineering focus |
 | :--- | :--- |
-| [Pipeline Medic](https://github.com/biswadip98/pipeline-medic) | Agentic CI/CD diagnosis and controlled remediation |
-| [AI Agent Practice](https://github.com/biswadip98/simple-ai-agent-practice) | Hands-on AI agent experimentation |
-| [DEVBOARD](https://github.com/biswadip98/DEVBOARD-3-tire-app) | CI/CD for a three-tier application |
-| [Shoplite](https://github.com/biswadip98/shoplite) | Application engineering |
-| [Portfolio website](https://github.com/biswadip98/my-portfolio-website) | Personal engineering portfolio |
+| [![AI Agent Practice](https://img.shields.io/badge/AI_Agent-Practice-A855F7?style=flat-square&logo=python&logoColor=white)](https://github.com/biswadip98/simple-ai-agent-practice) | Hands-on AI agent experimentation |
+| [![DEVBOARD](https://img.shields.io/badge/DEVBOARD-CI%2FCD-0891B2?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/biswadip98/DEVBOARD-3-tire-app) | CI/CD for a three-tier application |
+| [![Shoplite](https://img.shields.io/badge/Shoplite-Python-2563EB?style=flat-square&logo=python&logoColor=white)](https://github.com/biswadip98/shoplite) | Application engineering |
+| [![Portfolio](https://img.shields.io/badge/Personal-Portfolio-DB2777?style=flat-square)](https://github.com/biswadip98/my-portfolio-website) | Personal engineering portfolio |
 
-### Current engineering direction
+## 🎯 Current engineering direction
 
-- AI-assisted Kubernetes incident triage using read-only MCP tools.
-- Retrieval-grounded diagnosis from team runbooks and operational knowledge.
-- Safer agent execution with explicit privileges, policy enforcement and audit trails.
-- Agent reliability, evaluation, memory and observability.
-- Production-grade GitOps and cloud-native software delivery.
+- **Intelligent incident response:** Kubernetes diagnosis with read-only MCP and retrieval-grounded runbooks.
+- **Reliable AI agents:** memory, evaluation, observability and Amazon Bedrock AgentCore.
+- **Secure delivery:** policy-controlled execution, human approval, audit trails and production GitOps.
 
-## Contribution activity
+## 🐍 Contribution activity
 
-<p align="center">
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/biswadip98/biswadip98/output/snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/biswadip98/biswadip98/output/snake.svg"/>
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/biswadip98/biswadip98/output/snake-dark.svg" width="100%"/>
 </picture>
-</p>
+
+</div>
 
 ---
 
 <div align="center">
 
 **Build intelligent systems. Keep humans in control.**
-
-AI DevOps Engineer · Agentic DevOps Engineer
 
 [Portfolio](https://www.biswadip.online/) · [LinkedIn](https://www.linkedin.com/in/biswadipbhattacharjee/) · [GitHub](https://github.com/biswadip98)
 
