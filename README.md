@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About me
 
-I'm **Biswadip Bhattacharjee**, an AI DevOps and Agentic DevOps Engineer with **2.5+ years of DevOps experience** across AWS, Kubernetes, CI/CD, GitOps, DevSecOps and observability.
+I'm **Biswadip Bhattacharjee**, an AI DevOps and Agentic DevOps Engineer with hands-on experience across AWS, Kubernetes, CI/CD, GitOps, DevSecOps and observability.
 
 I build AI-assisted engineering workflows that turn operational evidence into actionable, reviewable remediation — with explicit permissions, security controls and human approval.
 
@@ -63,7 +63,7 @@ EC2 · EKS · VPC · IAM · S3 · ALB · Secrets Manager · CloudWatch
 
 ![Delivery and GitOps](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git&theme=dark)
 
-Argo CD · Helm · HPA · Envoy Gateway · Gateway API · ChatOps
+Argo CD · Helm · GitOps. HPA · Envoy Gateway · Gateway API · ChatOps
 
 **🛡️ Observability, DevSecOps & automation**
 
